@@ -1,0 +1,23 @@
+# Umgebungsdateien (nur die Vorlage wird versioniert)
+.env
+.env.*
+!.env.example
+
+# Schlüssel- und Signaturdateien
+*.pem
+*.key
+*.p8
+*.p12
+*.jks
+*.keystore
+*.mobileprovision
+
+# Zugangsdaten
+credentials.json
+service-account*.json
+secrets.*
+
+# Betriebssystem
+.DS_Store
+Thumbs.db
+desktop.ini
