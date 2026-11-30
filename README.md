@@ -24,6 +24,13 @@ A virtual pet made of starlight for iOS. It hatches from an egg of light and gro
 
 [App Store](https://apps.apple.com/app/id6818081961) · [lumino.fluxera.us](https://lumino.fluxera.us)
 
+### Open source
+
+| Project | What it is |
+|---|---|
+| [AI Chat Sounds](https://github.com/Canni22/ai-chat-sounds) | Sound cues for AI chat interfaces: thinking, streaming, done, tool calls, approvals, errors, voice. Off until users turn them on. [Listen →](https://canni22.github.io/ai-chat-sounds/) |
+| [Calm Agent Sounds](https://github.com/Canni22/calm-agent-sounds) | Quiet notification sounds for Claude Code, Codex and other coding agents. Works with peon-ping. [Listen →](https://canni22.github.io/calm-agent-sounds/) |
+
 ### Get in touch
 
 - **New project:** [code-labor.com](https://code-labor.com/?utm_source=github&utm_medium=profile&utm_campaign=canni22#kontakt) · [contact@code-labor.com](mailto:contact@code-labor.com)
