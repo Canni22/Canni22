@@ -1,20 +1,52 @@
-## Hi, I'm Canni. I design how apps look, feel and sound.
+<a href="https://code-labor.com/?utm_source=github&utm_medium=profile&utm_campaign=canni22">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
+    <img src="assets/banner-light.png" width="100%" alt="Canni: graphic, media, web and sound designer at Code Labor. 15+ years in graphic design. Photoshop, Illustrator, UI/UX and web design.">
+  </picture>
+</a>
 
-I'm the designer and sound specialist at **[Code Labor](https://code-labor.com/?utm_source=github&utm_medium=profile&utm_campaign=canni22)**: AI solutions, apps & software, built secure, ready to use. For teams in the US and Europe.
+## Hi, I'm Canni. I design how brands, apps and websites look, feel and sound.
+
+More than 15 years in graphic and media design, from brand identities and print to websites, apps and sound.
+Today I'm the designer and sound specialist at **[Code Labor](https://code-labor.com/?utm_source=github&utm_medium=profile&utm_campaign=canni22)**: AI solutions, apps & software, built secure, ready to use. For teams in the US and Europe.
 
 **[→ Talk to us about your project](https://code-labor.com/?utm_source=github&utm_medium=profile&utm_campaign=canni22#kontakt)** · free 30-minute intro call
 
 ### What I do
 
-- **UI/UX, design & branding** · app and web interfaces, icons, app store visuals, brand identities
+- **Graphic & media design** · brand identities, logos, print and digital media, app store visuals
+- **Web design** · websites and web apps that are clear, fast and accessible
+- **UI/UX for apps** · interfaces for iOS, Android and the web, from concept to production
 - **Sound design** · UI sounds, character voices and music for apps and games
-- **Design for everyone** · contrast, focus, motion and sound that work for all users
 
-### What we build at Code Labor
+### Toolbox
 
-AI solutions · App development · Websites & web apps · Cybersecurity & compliance · Accessibility (ADA & WCAG) · UI/UX, design & branding
+| | |
+|---|---|
+| **Design** | Adobe Photoshop · Adobe Illustrator |
+| **Languages** | TypeScript · JavaScript · HTML · CSS |
+| **Frameworks** | React · React Native (Expo) · Next.js · Three.js · Tailwind CSS |
+| **Platforms** | iOS (App Store) · Cloudflare Workers · GitHub Pages |
+| **Sound** | Sound design and synthesis in code (Web Audio, Node.js) |
 
-→ [code-labor.com](https://code-labor.com/?utm_source=github&utm_medium=profile&utm_campaign=canni22) · [Deutsch](https://code-labor.com/de/index.html?utm_source=github&utm_medium=profile&utm_campaign=canni22)
+### Open source
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Canni22/ai-chat-sounds"><img src="assets/ai-chat-sounds.png" alt="AI Chat Sounds: sound cues for AI chat interfaces"></a>
+      <p><b><a href="https://github.com/Canni22/ai-chat-sounds">AI Chat Sounds</a></b><br>
+      Sound cues for AI chat interfaces: thinking, streaming, done, tool calls, approvals, errors, voice. Off until users turn them on.<br>
+      <a href="https://canni22.github.io/ai-chat-sounds/">Listen and try the demo →</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Canni22/calm-agent-sounds"><img src="assets/calm-agent-sounds.png" alt="Calm Agent Sounds: quiet notification sounds for coding agents"></a>
+      <p><b><a href="https://github.com/Canni22/calm-agent-sounds">Calm Agent Sounds</a></b><br>
+      Quiet notification sounds for Claude Code, Codex and other coding agents. Works with peon-ping.<br>
+      <a href="https://canni22.github.io/calm-agent-sounds/">Listen to both packs →</a></p>
+    </td>
+  </tr>
+</table>
 
 ### Featured: Lumino – Cosmic Pet
 
@@ -24,12 +56,9 @@ A virtual pet made of starlight for iOS. It hatches from an egg of light and gro
 
 [App Store](https://apps.apple.com/app/id6818081961) · [lumino.fluxera.us](https://lumino.fluxera.us)
 
-### Open source
+### What we build at Code Labor
 
-| Project | What it is |
-|---|---|
-| [AI Chat Sounds](https://github.com/Canni22/ai-chat-sounds) | Sound cues for AI chat interfaces: thinking, streaming, done, tool calls, approvals, errors, voice. Off until users turn them on. [Listen →](https://canni22.github.io/ai-chat-sounds/) |
-| [Calm Agent Sounds](https://github.com/Canni22/calm-agent-sounds) | Quiet notification sounds for Claude Code, Codex and other coding agents. Works with peon-ping. [Listen →](https://canni22.github.io/calm-agent-sounds/) |
+AI solutions · App development · Websites & web apps · Cybersecurity & compliance · Accessibility (ADA & WCAG) · UI/UX, design & branding
 
 ### Get in touch
 
