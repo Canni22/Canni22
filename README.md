@@ -1,74 +1,70 @@
 <a href="https://code-labor.com/?utm_source=github&utm_medium=profile&utm_campaign=canni22">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
-    <img src="assets/banner-light.png" width="100%" alt="Canni: graphic, media, web and sound designer at Code Labor. 15+ years in graphic design. Photoshop, Illustrator, UI/UX and web design.">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+    <img src="assets/hero-light.svg" width="100%" alt="Canni. Design engineer at Code Labor: interface, sound and code.">
   </picture>
 </a>
 
-## Hi, I'm Canni. I design how brands, apps and websites look, feel and sound.
+I design interfaces, build them in TypeScript and synthesize the sound they make. Before that came more than 15 years of graphic and media design. Today I work as a design engineer at [Code Labor](https://code-labor.com/?utm_source=github&utm_medium=profile&utm_campaign=canni22) in Stuttgart.
 
-More than 15 years in graphic and media design, from brand identities and print to websites, apps and sound.
-Today I'm the designer and sound specialist at **[Code Labor](https://code-labor.com/?utm_source=github&utm_medium=profile&utm_campaign=canni22)**: AI solutions, apps & software, built secure, ready to use. For teams in the US and Europe.
+Most of my code lives in private product repositories. This page shows what is inside them.
 
-**[→ Talk to us about your project](https://code-labor.com/?utm_source=github&utm_medium=profile&utm_campaign=canni22#kontakt)** · free 30-minute intro call · [Portfolio](https://canni22.github.io)
+### Selected work
 
-### What I do
+<a href="https://apps.apple.com/app/id6818081961">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/work-lumino-dark.svg">
+    <img src="assets/work-lumino-light.svg" width="100%" alt="Lumino, a virtual pet for iOS, on the App Store. A sound palette in JavaScript renders 602 WAV files into an Expo app that draws its scene in Skia; the app talks to a Cloudflare Worker with a D1 database.">
+  </picture>
+</a>
 
-- **Graphic & media design** · brand identities, logos, print and digital media, app store visuals
-- **Web design** · websites and web apps that are clear, fast and accessible
-- **UI/UX for apps** · interfaces for iOS, Android and the web, from concept to production
-- **Sound design** · UI sounds, character voices and music for apps and games
+**[Lumino](https://apps.apple.com/app/id6818081961)** is a virtual pet for iOS that hatches from an egg of light and grows into one of twelve forms. No ads, no account, 20 languages. Built with [Mahere](https://github.com/Bahoz420). More than half of the commits are mine: design, sound and most of the drawing code.
 
-### Toolbox
+- **Drawn in code.** The whole scene is painted in Skia, frame by frame. Sky shaders that took about 90% of a frame now render twice a second into a half-size offscreen image, and the room is cached as two parallax layers.
+- **Synthesized sound.** All 602 sound files come from one JavaScript palette without dependencies: one key, one shared room, loudness matched to each sound's role. Every run writes identical files.
+- **Checked before it reaches a phone.** Custom scripts rebuild each worklet the way the UI thread loads it and catch ordering mistakes that pass in Node but crash on a device.
 
-| | |
-|---|---|
-| **Design** | Adobe Photoshop · Adobe Illustrator |
-| **Languages** | TypeScript · JavaScript · HTML · CSS |
-| **Frameworks** | React · React Native (Expo) · Next.js · Three.js · Tailwind CSS |
-| **Platforms** | iOS (App Store) · Cloudflare Workers · GitHub Pages |
-| **Sound** | Sound design and synthesis in code (Web Audio, Node.js) |
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/work-geo-dark.svg">
+  <img src="assets/work-geo-light.svg" width="100%" alt="GEO-TRACKER PRO, GPS-verified time tracking, in TestFlight. An Expo app and an Electron console talk to a Hono API on Cloudflare Workers, with one D1 database per company and R2 for updates.">
+</picture>
 
-### Open source
+**GEO-TRACKER PRO** is a time clock for teams that checks the location of every clock-in: an app for employees and a desktop console for the office. Solo build, currently in TestFlight.
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <a href="https://github.com/Canni22/ai-chat-sounds"><img src="assets/ai-chat-sounds.png" alt="AI Chat Sounds: sound cues for AI chat interfaces"></a>
-      <p><b><a href="https://github.com/Canni22/ai-chat-sounds">AI Chat Sounds</a></b><br>
-      Sound cues for AI chat interfaces: thinking, streaming, done, tool calls, approvals, errors, voice. Off until users turn them on.<br>
-      <a href="https://canni22.github.io/ai-chat-sounds/">Listen and try the demo →</a></p>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://github.com/Canni22/calm-agent-sounds"><img src="assets/calm-agent-sounds.png" alt="Calm Agent Sounds: quiet notification sounds for coding agents"></a>
-      <p><b><a href="https://github.com/Canni22/calm-agent-sounds">Calm Agent Sounds</a></b><br>
-      Quiet notification sounds for Claude Code, Codex and other coding agents. Works with peon-ping.<br>
-      <a href="https://canni22.github.io/calm-agent-sounds/">Listen to both packs →</a></p>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://github.com/Canni22/design-review-skill"><img src="assets/design-review-skill.png" alt="Design Review: a skill for Claude Code that reviews interfaces like a senior designer"></a>
-      <p><b><a href="https://github.com/Canni22/design-review-skill">Design Review</a></b><br>
-      A skill for Claude Code that reviews interfaces like a senior designer, with concrete fixes and WCAG 2.2.<br>
-      <a href="https://github.com/Canni22/design-review-skill">Get the skill →</a></p>
-    </td>
-  </tr>
-</table>
+- **One backend per company.** Each customer gets their own Cloudflare Worker and D1 database, created by a CLI. Updates roll through every tenant in order: migrations first, then code.
+- **Updates that old builds survive.** Native modules load optionally. On an older build, an over-the-air update shows a hint where the new feature would be instead of crashing.
+- **A console that updates itself.** Electron, React and Leaflet. One GitHub Actions workflow builds for Windows and macOS, and the Windows build updates itself from an R2 bucket.
+- **Tested end to end.** One run drives the real app and console code against a local API: login, GPS clock-in, break, clock-out, monthly export and roles.
 
-### Featured: Lumino – Cosmic Pet
+<a href="https://github.com/Canni22/ai-chat-sounds">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/work-sound-dark.svg">
+    <img src="assets/work-sound-light.svg" width="100%" alt="Sound for AI interfaces, open source. A synth engine renders loudness-mastered WAV packs for a web and React player and for coding-agent hooks.">
+  </picture>
+</a>
 
-A virtual pet made of starlight for iOS. It hatches from an egg of light and grows into one of twelve forms. No ads, no account, 20 languages. Built with [Mahere](https://github.com/Bahoz420).
+**[AI Chat Sounds](https://github.com/Canni22/ai-chat-sounds)** has 26 cues for chat interfaces: thinking, streaming, done, tool calls, errors. **[Calm Agent Sounds](https://github.com/Canni22/calm-agent-sounds)** has two notification packs for Claude Code, Codex and other coding agents, listed in the peon-ping registry. Listen: [chat demo](https://canni22.github.io/ai-chat-sounds/) · [agent packs](https://canni22.github.io/calm-agent-sounds/).
 
-**My part:** design and sound design, plus a lot of the game itself. Every sound in the app, from Lumino's little voice to the music box, is synthesized in code.
+- **No samples.** A small synthesizer in plain JavaScript makes every sound. Rendering is deterministic, and a test checks that the shipped files match their recipes.
+- **Mastered to targets.** Each agent cue is rendered to a loudness target for its role (ITU-R BS.1770): −17 LUFS for "the agent needs you", down to −26 LUFS for "still working".
+- **Accessible by default.** Sound stays off until a user turns it on, loops stop on their own, reduced motion halves the volume, and every cue can announce itself to screen readers.
 
-[App Store](https://apps.apple.com/app/id6818081961) · [lumino.fluxera.us](https://lumino.fluxera.us)
+Also open source: **[Design Review](https://github.com/Canni22/design-review-skill)**, a skill for Claude Code that reviews interfaces against WCAG 2.2 AA and returns concrete fixes.
 
-### What we build at Code Labor
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
+  <img src="assets/activity-light.svg" width="100%" alt="Contributions in the last 12 months, one column per week. Redrawn every Monday.">
+</picture>
 
-AI solutions · App development · Websites & web apps · Cybersecurity & compliance · Accessibility (ADA & WCAG) · UI/UX, design & branding
+### Stack
 
-### Get in touch
+**Interface** · TypeScript, React Native (Expo), Skia, Reanimated, React, Electron, Three.js<br>
+**Backend** · Cloudflare Workers, D1, R2, Durable Objects, Hono<br>
+**Sound** · Procedural synthesis in JavaScript, Web Audio, loudness mastering<br>
+**Design** · Photoshop, Illustrator; brand, print and UI
 
-- **New project:** [code-labor.com](https://code-labor.com/?utm_source=github&utm_medium=profile&utm_campaign=canni22#kontakt) · [contact@code-labor.com](mailto:contact@code-labor.com)
-- **Deutsch:** [code-labor.com/de](https://code-labor.com/de/index.html?utm_source=github&utm_medium=profile&utm_campaign=canni22#kontakt) · [kontakt@code-labor.com](mailto:kontakt@code-labor.com)
-- **Portfolio:** [canni22.github.io](https://canni22.github.io)
-- Based in Stuttgart, Germany
+### Contact
+
+New project? [code-labor.com](https://code-labor.com/?utm_source=github&utm_medium=profile&utm_campaign=canni22#kontakt) · [contact@code-labor.com](mailto:contact@code-labor.com) · [Portfolio](https://canni22.github.io)
+
+<sub>The graphics on this page are generated from code in <a href="design">design/</a>: text set as outlines, one drawing for both themes, and an activity chart that a GitHub Action redraws every Monday.</sub>
