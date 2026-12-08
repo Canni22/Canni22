@@ -21,3 +21,6 @@ secrets.*
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Abhängigkeiten
+node_modules/

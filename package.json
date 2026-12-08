@@ -1,0 +1,16 @@
+{
+  "name": "canni22-profile",
+  "private": true,
+  "type": "module",
+  "description": "Source of the graphics on github.com/Canni22",
+  "scripts": {
+    "build": "node design/build.mjs",
+    "activity": "node design/activity.mjs",
+    "glyphs": "node design/tools/extract-glyphs.mjs"
+  },
+  "devDependencies": {
+    "@expo-google-fonts/instrument-sans": "^0.4.1",
+    "@expo-google-fonts/jetbrains-mono": "^0.4.1",
+    "fontkit": "^3.0.0"
+  }
+}
