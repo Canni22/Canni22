@@ -53,7 +53,7 @@ Also open source: **[Design Review](https://github.com/Canni22/design-review-ski
 
 ### Everything at Code Labor
 
-At Code Labor I work with my colleague and friend [Mahere](https://github.com/Bahoz420). These are the studio's apps, tools and games. Each tile opens its project page.
+At Code Labor I work with [Mahere](https://github.com/Bahoz420). He is my colleague and friend. These are the studio's apps, tools and games. Each tile opens its project page.
 
 <table>
 <tr>
