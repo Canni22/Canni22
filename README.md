@@ -51,6 +51,85 @@ Most of my code lives in private product repositories. This page shows what is i
 
 Also open source: **[Design Review](https://github.com/Canni22/design-review-skill)**, a skill for Claude Code that reviews interfaces against WCAG 2.2 AA and returns concrete fixes.
 
+### Everything at Code Labor
+
+At Code Labor I work with my colleague and friend [Mahere](https://github.com/Bahoz420). These are the studio's apps, tools and games. Each tile opens its project page.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://code-labor.com/?utm_source=github&utm_medium=profile&utm_campaign=canni22#projekt/lumino"><img src="assets/projects/lumino.webp" width="100%" alt="Lumino cover: a glowing cat-like creature of starlight with flowers in its hair, next to the Lumino logo"></a><br>
+<b><a href="https://code-labor.com/?utm_source=github&utm_medium=profile&utm_campaign=canni22#projekt/lumino">Lumino</a></b> · Virtual pet for iOS<br>
+<sub>App Store · built with <a href="https://github.com/Bahoz420">Mahere</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://code-labor.com/?utm_source=github&utm_medium=profile&utm_campaign=canni22#projekt/appxpose"><img src="assets/projects/appxpose.webp" width="100%" alt="AppXpose cover: three phone screens with trackers, sensors and connections"></a><br>
+<b><a href="https://code-labor.com/?utm_source=github&utm_medium=profile&utm_campaign=canni22#projekt/appxpose">AppXpose</a></b> · Shows the trackers and data leaks behind your apps<br>
+<sub>App Store and Google Play</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://code-labor.com/?utm_source=github&utm_medium=profile&utm_campaign=canni22#projekt/velum"><img src="assets/projects/velum.webp" width="100%" alt="VELUM cover: phone screens of a private photo library"></a><br>
+<b><a href="https://code-labor.com/?utm_source=github&utm_medium=profile&utm_campaign=canni22#projekt/velum">VELUM</a></b> · Finds sensitive photos and puts them away, on the iPhone<br>
+<sub>App Store</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://code-labor.com/?utm_source=github&utm_medium=profile&utm_campaign=canni22#projekt/car-showrooms"><img src="assets/projects/car-showrooms.webp" width="100%" alt="Car Showrooms cover: phones showing cars placed in a bright showroom"></a><br>
+<b><a href="https://code-labor.com/?utm_source=github&utm_medium=profile&utm_campaign=canni22#projekt/car-showrooms">Car Showrooms</a></b> · Showroom images for car dealerships, in minutes<br>
+<sub>Live for dealerships</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://code-labor.com/?utm_source=github&utm_medium=profile&utm_campaign=canni22#projekt/geo-tracker-pro"><img src="assets/projects/geo-tracker-pro.webp" width="100%" alt="GEO-TRACKER PRO cover: a phone with a running shift timer next to the control center with a map"></a><br>
+<b><a href="https://code-labor.com/?utm_source=github&utm_medium=profile&utm_campaign=canni22#projekt/geo-tracker-pro">GEO-TRACKER PRO</a></b> · Time clock with a GPS check: app and control center<br>
+<sub>Beta in TestFlight</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://code-labor.com/?utm_source=github&utm_medium=profile&utm_campaign=canni22#projekt/aura-echo-of-ourelios"><img src="assets/projects/aura-echo-of-ourelios.webp" width="100%" alt="AURA key art: a warrior in a green robe in a forest, next to the game title"></a><br>
+<b><a href="https://code-labor.com/?utm_source=github&utm_medium=profile&utm_campaign=canni22#projekt/aura-echo-of-ourelios">AURA: Echo of Ourelios</a></b> · 2.5D action adventure for PC and Steam<br>
+<sub>In development</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://code-labor.com/?utm_source=github&utm_medium=profile&utm_campaign=canni22#projekt/lunabia"><img src="assets/projects/lunabia.webp" width="100%" alt="Lunabia cover: phone screens with a day view, a growth chart and a cycle calendar"></a><br>
+<b><a href="https://code-labor.com/?utm_source=github&utm_medium=profile&utm_campaign=canni22#projekt/lunabia">Lunabia</a></b> · Family app for moments, growth and cycle tracking<br>
+<sub>In development</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://code-labor.com/?utm_source=github&utm_medium=profile&utm_campaign=canni22#projekt/profile-studio"><img src="assets/projects/profile-studio.webp" width="100%" alt="Profile Studio cover: the app with a live profile preview"></a><br>
+<b><a href="https://code-labor.com/?utm_source=github&utm_medium=profile&utm_campaign=canni22#projekt/profile-studio">Profile Studio</a></b> · Windows app that designs and publishes a GitHub profile<br>
+<sub>Internal tool</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://code-labor.com/?utm_source=github&utm_medium=profile&utm_campaign=canni22#projekt/cl-project"><img src="assets/projects/cl-project.webp" width="100%" alt="CL Project cover: two task boards on desktop and phone"></a><br>
+<b><a href="https://code-labor.com/?utm_source=github&utm_medium=profile&utm_campaign=canni22#projekt/cl-project">CL Project</a></b> · Workspace for two: boards, tasks and files<br>
+<sub>Internal · web and iPhone</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://code-labor.com/?utm_source=github&utm_medium=profile&utm_campaign=canni22#projekt/veto-30"><img src="assets/projects/veto-30.webp" width="100%" alt="VETO 30: an AI-generated artist on a rooftop above Berlin at night"></a><br>
+<b><a href="https://code-labor.com/?utm_source=github&utm_medium=profile&utm_campaign=canni22#projekt/veto-30">VETO 30</a></b> · AI character and music video for an artist persona<br>
+<sub>Ongoing</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://code-labor.com/?utm_source=github&utm_medium=profile&utm_campaign=canni22"><img src="assets/projects/code-labor-website.webp" width="100%" alt="Code Labor website: the logo with the line AI solutions, apps and software, next to a service panel"></a><br>
+<b><a href="https://code-labor.com/?utm_source=github&utm_medium=profile&utm_campaign=canni22">Code Labor website</a></b> · The studio's site with an AI calculator, a website check and sound<br>
+<sub>Live at code-labor.com</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Canni22/ai-chat-sounds"><img src="assets/projects/sounds.webp" width="100%" alt="AI Chat Sounds header with a waveform and a sound toggle"></a><br>
+<b><a href="https://github.com/Canni22/ai-chat-sounds">AI Chat Sounds</a></b> · Sound cues for AI chat interfaces, plus calm packs for coding agents<br>
+<sub>Open source</sub>
+</td>
+</tr>
+</table>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
   <img src="assets/activity-light.svg" width="100%" alt="Contributions in the last 12 months, one column per week. Redrawn every Monday.">
@@ -67,4 +146,4 @@ Also open source: **[Design Review](https://github.com/Canni22/design-review-ski
 
 New project? [code-labor.com](https://code-labor.com/?utm_source=github&utm_medium=profile&utm_campaign=canni22#kontakt) · [contact@code-labor.com](mailto:contact@code-labor.com) · [Portfolio](https://canni22.github.io)
 
-<sub>The graphics on this page are generated from code in <a href="design">design/</a>: text set as outlines, one drawing for both themes, and an activity chart that a GitHub Action redraws every Monday.</sub>
+<sub>The work cards and the activity chart are generated from code in <a href="design">design/</a>: text set as outlines, one drawing for both themes, and a chart that a GitHub Action redraws every Monday. The project tiles are the covers from code-labor.com.</sub>
