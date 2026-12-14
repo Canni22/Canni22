@@ -1,0 +1,191 @@
+{
+  "version": 1,
+  "hero": {
+    "eyebrow": "INTERFACE  ·  SOUND  ·  CODE",
+    "name": "Canni",
+    "role": "Design engineer at",
+    "company": "Code Labor",
+    "linkLabel": "CODE-LABOR.COM →",
+    "link": "https://code-labor.com/?utm_source=github&utm_medium=profile&utm_campaign=canni22",
+    "alt": "Canni. Design engineer at Code Labor: interface, sound and code."
+  },
+  "intro": "I design interfaces, build them in TypeScript and synthesize the sound they make. Before that came more than 15 years of graphic and media design. Today I work as a design engineer at [Code Labor](https://code-labor.com/?utm_source=github&utm_medium=profile&utm_campaign=canni22) in Stuttgart.\n\nMost of my code lives in private product repositories. This page shows what is inside them.",
+  "workHeading": "Selected work",
+  "work": [
+    {
+      "id": "lumino",
+      "kind": "MOBILE APP",
+      "title": "Lumino",
+      "line": "A virtual pet made of starlight.",
+      "status": "ON THE APP STORE",
+      "live": true,
+      "row": "sound-palette.js > 602 WAV > *Expo app · Skia scene > Worker > D1",
+      "alt": "Lumino, a virtual pet for iOS, on the App Store. A sound palette in JavaScript renders 602 WAV files into an Expo app that draws its scene in Skia; the app talks to a Cloudflare Worker with a D1 database.",
+      "link": "https://apps.apple.com/app/id6818081961",
+      "body": "**[Lumino](https://apps.apple.com/app/id6818081961)** is a virtual pet for iOS that hatches from an egg of light and grows into one of twelve forms. No ads, no account, 20 languages. Built with [Mahere](https://github.com/Bahoz420). More than half of the commits are mine: design, sound and most of the drawing code.\n\n- **Drawn in code.** The whole scene is painted in Skia, frame by frame. Sky shaders that took about 90% of a frame now render twice a second into a half-size offscreen image, and the room is cached as two parallax layers.\n- **Synthesized sound.** All 602 sound files come from one JavaScript palette without dependencies: one key, one shared room, loudness matched to each sound's role. Every run writes identical files.\n- **Checked before it reaches a phone.** Custom scripts rebuild each worklet the way the UI thread loads it and catch ordering mistakes that pass in Node but crash on a device."
+    },
+    {
+      "id": "geo",
+      "kind": "MOBILE APP + DESKTOP",
+      "title": "GEO-TRACKER PRO",
+      "line": "A time clock that checks where you clock in.",
+      "status": "IN TESTFLIGHT",
+      "live": false,
+      "row": "Expo app + Electron console > *Hono on Workers > D1 per company + R2",
+      "alt": "GEO-TRACKER PRO, GPS-verified time tracking, in TestFlight. An Expo app and an Electron console talk to a Hono API on Cloudflare Workers, with one D1 database per company and R2 for updates.",
+      "link": "",
+      "body": "**GEO-TRACKER PRO** is a time clock for teams that checks the location of every clock-in: an app for employees and a desktop console for the office. Solo build, currently in TestFlight.\n\n- **One backend per company.** Each customer gets their own Cloudflare Worker and D1 database, created by a CLI. Updates roll through every tenant in order: migrations first, then code.\n- **Updates that old builds survive.** Native modules load optionally. On an older build, an over-the-air update shows a hint where the new feature would be instead of crashing.\n- **A console that updates itself.** Electron, React and Leaflet. One GitHub Actions workflow builds for Windows and macOS, and the Windows build updates itself from an R2 bucket.\n- **Tested end to end.** One run drives the real app and console code against a local API: login, GPS clock-in, break, clock-out, monthly export and roles."
+    },
+    {
+      "id": "sound",
+      "kind": "OPEN SOURCE",
+      "title": "Sound for AI interfaces",
+      "line": "Cues for chat UIs and coding agents, synthesized in code.",
+      "status": "MIT + CC BY 4.0",
+      "live": true,
+      "row": "*synth engine > mastering > WAV packs > web · React + agent hooks",
+      "alt": "Sound for AI interfaces, open source. A synth engine renders loudness-mastered WAV packs for a web and React player and for coding-agent hooks.",
+      "link": "https://github.com/Canni22/ai-chat-sounds",
+      "body": "**[AI Chat Sounds](https://github.com/Canni22/ai-chat-sounds)** has 26 cues for chat interfaces: thinking, streaming, done, tool calls, errors. **[Calm Agent Sounds](https://github.com/Canni22/calm-agent-sounds)** has two notification packs for Claude Code, Codex and other coding agents, listed in the peon-ping registry. Listen: [chat demo](https://canni22.github.io/ai-chat-sounds/) · [agent packs](https://canni22.github.io/calm-agent-sounds/).\n\n- **No samples.** A small synthesizer in plain JavaScript makes every sound. Rendering is deterministic, and a test checks that the shipped files match their recipes.\n- **Mastered to targets.** Each agent cue is rendered to a loudness target for its role (ITU-R BS.1770): −17 LUFS for \"the agent needs you\", down to −26 LUFS for \"still working\".\n- **Accessible by default.** Sound stays off until a user turns it on, loops stop on their own, reduced motion halves the volume, and every cue can announce itself to screen readers."
+    }
+  ],
+  "afterWork": "Also open source: **[Design Review](https://github.com/Canni22/design-review-skill)**, a skill for Claude Code that reviews interfaces against WCAG 2.2 AA and returns concrete fixes.",
+  "activity": {
+    "show": true,
+    "alt": "Contributions in the last 12 months, one column per week. Redrawn every Monday."
+  },
+  "stackHeading": "Stack",
+  "stackMode": "text",
+  "stack": [
+    {
+      "label": "Interface",
+      "line": "TypeScript, React Native (Expo), Skia, Reanimated, React, Electron, Three.js",
+      "badges": []
+    },
+    {
+      "label": "Backend",
+      "line": "Cloudflare Workers, D1, R2, Durable Objects, Hono",
+      "badges": []
+    },
+    {
+      "label": "Sound",
+      "line": "Procedural synthesis in JavaScript, Web Audio, loudness mastering",
+      "badges": [
+        "Procedural synthesis",
+        "Web Audio",
+        "Loudness mastering"
+      ]
+    },
+    {
+      "label": "Design",
+      "line": "Photoshop, Illustrator; brand, print and UI",
+      "badges": [
+        "Photoshop",
+        "Illustrator",
+        "Brand",
+        "Print",
+        "UI"
+      ]
+    }
+  ],
+  "contactHeading": "Contact",
+  "contact": "New project? [code-labor.com](https://code-labor.com/?utm_source=github&utm_medium=profile&utm_campaign=canni22#kontakt) · [contact@code-labor.com](mailto:contact@code-labor.com) · [Portfolio](https://canni22.github.io)",
+  "footer": "The graphics on this page are generated from code in <a href=\"design\">design/</a>: text set as outlines, one drawing for both themes, and an activity chart that a GitHub Action redraws every Monday.",
+  "profile": {
+    "name": "Caner Turan",
+    "bio": "Design engineer at Code Labor. I design interfaces, build them in TypeScript and synthesize their sound. Lumino (iOS) · GEO-TRACKER PRO.",
+    "company": "Code Labor",
+    "location": "Stuttgart",
+    "blog": "https://code-labor.com",
+    "hireable": true
+  },
+  "repos": [
+    {
+      "name": "Canni22",
+      "description": "Profile of Canni, design engineer at Code Labor. Every graphic on it is generated from code.",
+      "homepage": "https://code-labor.com",
+      "topics": [
+        "generative-design",
+        "github-profile",
+        "profile-readme",
+        "svg"
+      ]
+    },
+    {
+      "name": "ai-chat-sounds",
+      "description": "Sound cues for AI chat interfaces: send, thinking, streaming, done, tool calls, errors and voice. Off until users turn them on.",
+      "homepage": "https://canni22.github.io/ai-chat-sounds/",
+      "topics": [
+        "a11y",
+        "accessibility",
+        "ai",
+        "audio",
+        "chat-ui",
+        "chatbot",
+        "creative-commons",
+        "free-sounds",
+        "llm",
+        "procedural-audio",
+        "react",
+        "sound-design",
+        "sound-effects",
+        "ui-design",
+        "ui-sounds",
+        "ux",
+        "wcag",
+        "web-audio"
+      ]
+    },
+    {
+      "name": "calm-agent-sounds",
+      "description": "Quiet notification sounds for Claude Code, Codex and other coding agents. CESP sound packs, works with peon-ping.",
+      "homepage": "https://canni22.github.io/calm-agent-sounds/",
+      "topics": [
+        "cesp",
+        "claude-code",
+        "codex",
+        "coding-agents",
+        "creative-commons",
+        "hooks",
+        "notifications",
+        "peon-ping",
+        "procedural-audio",
+        "sound-design",
+        "sound-pack",
+        "ui-sounds"
+      ]
+    },
+    {
+      "name": "design-review-skill",
+      "description": "A skill for Claude Code that reviews interfaces like a senior designer: hierarchy, typography, spacing, contrast, states, forms, motion and sound, against WCAG 2.2 AA.",
+      "homepage": "https://canni22.github.io",
+      "topics": [
+        "a11y",
+        "accessibility",
+        "agent-skills",
+        "claude-code",
+        "claude-skills",
+        "code-review",
+        "design-review",
+        "design-system",
+        "typography",
+        "ui-design",
+        "ux",
+        "wcag"
+      ]
+    },
+    {
+      "name": "Canni22.github.io",
+      "description": "Portfolio of Canni, design engineer at Code Labor: interface, sound and code.",
+      "homepage": "https://canni22.github.io",
+      "topics": [
+        "github-pages",
+        "graphic-design",
+        "portfolio",
+        "sound-design",
+        "ui-design",
+        "web-design"
+      ]
+    }
+  ]
+}
